@@ -1,0 +1,63 @@
+{
+  "title": "Call to action",
+  "uid": "cs_cta",
+  "description": "A short pitch with up to two buttons.",
+  "schema": [
+    {
+      "data_type": "text",
+      "uid": "heading",
+      "display_name": "Heading",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "A short, direct heading, e.g. \"Ready to get started?\"",
+        "default_value": "",
+        "version": 3
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "max": 100
+    },
+    {
+      "data_type": "text",
+      "uid": "body",
+      "display_name": "Body",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Optional supporting text. One or two sentences.",
+        "default_value": "",
+        "multiline": true,
+        "version": 3
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "max": 300
+    },
+    {
+      "data_type": "global_field",
+      "uid": "buttons",
+      "display_name": "Buttons",
+      "mandatory": false,
+      "multiple": true,
+      "max_instance": 2,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Up to 2 buttons. Put the most important action first."
+      },
+      "reference_to": "cs_button"
+    }
+  ]
+}

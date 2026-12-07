@@ -1,0 +1,86 @@
+{
+  "title": "Link",
+  "uid": "cs_link",
+  "description": "A link to a page or article on this site, or to an external address. Used inside buttons, cards and navigation.",
+  "schema": [
+    {
+      "data_type": "text",
+      "uid": "label",
+      "display_name": "Label",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "The visible link text. Say where it goes, e.g. \"Read the pricing guide\". Avoid \"Click here\".",
+        "default_value": "",
+        "version": 3
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "max": 80
+    },
+    {
+      "data_type": "reference",
+      "uid": "internal",
+      "display_name": "Internal link",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Pick a page or article on this site. Fill this OR External URL, not both. If both are filled, the site uses this one.",
+        "ref_multiple": false,
+        "ref_multiple_content_types": true
+      },
+      "reference_to": [
+        "cs_page",
+        "cs_article"
+      ]
+    },
+    {
+      "data_type": "text",
+      "uid": "external_url",
+      "display_name": "External URL",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Full address of another website, e.g. https://example.com. Also accepts mailto: and tel: links. Leave empty if you picked an internal link.",
+        "default_value": "",
+        "placeholder": "https://",
+        "version": 3
+      },
+      "format": "^(https?://|mailto:|tel:).+",
+      "error_messages": {
+        "format": "Start with https://, mailto: or tel:"
+      }
+    },
+    {
+      "data_type": "text",
+      "uid": "accessible_label",
+      "display_name": "Accessible label",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Optional. Extra context read out by screen readers when the label alone is unclear, e.g. \"Read more about pricing plans\" for a link labeled \"Read more\".",
+        "default_value": "",
+        "version": 3
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "max": 150
+    }
+  ]
+}

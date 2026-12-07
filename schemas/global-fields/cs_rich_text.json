@@ -1,0 +1,33 @@
+{
+  "title": "Rich text",
+  "uid": "cs_rich_text",
+  "description": "A section of formatted text.",
+  "schema": [
+    {
+      "data_type": "json",
+      "uid": "body",
+      "display_name": "Body",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "The text for this section. Use heading styles in order (H2, then H3). Give every image you add here alt text in its image settings.",
+        "allow_json_rte": true,
+        "embed_entry": false,
+        "default_value": "",
+        "multiline": false,
+        "rich_text_type": "advanced",
+        "options": []
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "reference_to": [
+        "sys_assets"
+      ]
+    }
+  ]
+}

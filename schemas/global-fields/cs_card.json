@@ -1,0 +1,76 @@
+{
+  "title": "Card",
+  "uid": "cs_card",
+  "description": "A teaser card: image, title, short summary and a link. Used in card grids and navigation panels.",
+  "schema": [
+    {
+      "data_type": "global_field",
+      "uid": "media",
+      "display_name": "Image",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Optional image at the top of the card."
+      },
+      "reference_to": "cs_media"
+    },
+    {
+      "data_type": "text",
+      "uid": "title",
+      "display_name": "Title",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Short card title.",
+        "default_value": "",
+        "version": 3
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "max": 80
+    },
+    {
+      "data_type": "text",
+      "uid": "summary",
+      "display_name": "Summary",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "One or two sentences about what the reader will find.",
+        "default_value": "",
+        "multiline": true,
+        "version": 3
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "max": 200
+    },
+    {
+      "data_type": "global_field",
+      "uid": "link",
+      "display_name": "Link",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Where the card goes when clicked."
+      },
+      "reference_to": "cs_link"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "title": "Content feed",
+  "uid": "cs_content_feed",
+  "description": "A list of articles or pages, picked by hand or filled automatically with the latest articles.",
+  "schema": [
+    {
+      "data_type": "global_field",
+      "uid": "header",
+      "display_name": "Section header",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Optional heading above the list."
+      },
+      "reference_to": "cs_section_header"
+    },
+    {
+      "data_type": "text",
+      "display_type": "dropdown",
+      "uid": "mode",
+      "display_name": "Mode",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Pick items by hand, or let the site show the newest articles automatically.",
+        "default_value": "latest",
+        "default_key": "Show latest automatically",
+        "version": 3
+      },
+      "enum": {
+        "advanced": true,
+        "choices": [
+          {
+            "key": "Show latest automatically",
+            "value": "latest"
+          },
+          {
+            "key": "Pick items by hand",
+            "value": "manual"
+          }
+        ]
+      }
+    },
+    {
+      "data_type": "reference",
+      "uid": "manual_items",
+      "display_name": "Items",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Used only when Mode is \"Pick items by hand\". Items appear in the order you add them.",
+        "ref_multiple": true,
+        "ref_multiple_content_types": true
+      },
+      "reference_to": [
+        "cs_article",
+        "cs_page"
+      ]
+    },
+    {
+      "data_type": "number",
+      "uid": "latest_count",
+      "display_name": "Number of items",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Used only when Mode is \"Show latest automatically\". The site shows this many of the newest articles that share a topic with the page this feed is on.",
+        "default_value": 3
+      },
+      "min": 1,
+      "max": 12
+    }
+  ]
+}

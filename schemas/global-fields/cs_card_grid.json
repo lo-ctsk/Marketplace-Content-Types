@@ -1,0 +1,70 @@
+{
+  "title": "Card grid",
+  "uid": "cs_card_grid",
+  "description": "A section of cards laid out in a grid.",
+  "schema": [
+    {
+      "data_type": "global_field",
+      "uid": "header",
+      "display_name": "Section header",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Optional heading above the cards."
+      },
+      "reference_to": "cs_section_header"
+    },
+    {
+      "data_type": "global_field",
+      "uid": "cards",
+      "display_name": "Cards",
+      "mandatory": true,
+      "multiple": true,
+      "max_instance": 12,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Add the cards in the order they should appear. Up to 12."
+      },
+      "reference_to": "cs_card"
+    },
+    {
+      "data_type": "text",
+      "display_type": "dropdown",
+      "uid": "columns",
+      "display_name": "Columns",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "How many cards per row on large screens. On small screens cards always stack.",
+        "default_value": "3",
+        "default_key": "3 per row",
+        "version": 3
+      },
+      "enum": {
+        "advanced": true,
+        "choices": [
+          {
+            "key": "2 per row",
+            "value": "2"
+          },
+          {
+            "key": "3 per row",
+            "value": "3"
+          },
+          {
+            "key": "4 per row",
+            "value": "4"
+          }
+        ]
+      }
+    }
+  ]
+}

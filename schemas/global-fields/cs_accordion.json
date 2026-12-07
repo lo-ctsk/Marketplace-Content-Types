@@ -1,0 +1,83 @@
+{
+  "title": "Accordion",
+  "uid": "cs_accordion",
+  "description": "Questions and answers that expand and collapse. Good for FAQs.",
+  "schema": [
+    {
+      "data_type": "global_field",
+      "uid": "header",
+      "display_name": "Section header",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Optional heading above the questions."
+      },
+      "reference_to": "cs_section_header"
+    },
+    {
+      "data_type": "group",
+      "uid": "items",
+      "display_name": "Questions",
+      "mandatory": true,
+      "multiple": true,
+      "max_instance": 30,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Add one row per question, in the order they should appear."
+      },
+      "schema": [
+        {
+          "data_type": "text",
+          "uid": "question",
+          "display_name": "Question",
+          "mandatory": true,
+          "multiple": false,
+          "non_localizable": false,
+          "unique": false,
+          "field_metadata": {
+            "description": "",
+            "instruction": "Write it the way a reader would ask it.",
+            "default_value": "",
+            "version": 3
+          },
+          "format": "",
+          "error_messages": {
+            "format": ""
+          },
+          "max": 200
+        },
+        {
+          "data_type": "json",
+          "uid": "answer",
+          "display_name": "Answer",
+          "mandatory": true,
+          "multiple": false,
+          "non_localizable": false,
+          "unique": false,
+          "field_metadata": {
+            "description": "",
+            "instruction": "Keep answers short. Link to a full page for long explanations.",
+            "allow_json_rte": true,
+            "embed_entry": false,
+            "default_value": "",
+            "multiline": false,
+            "rich_text_type": "basic",
+            "options": []
+          },
+          "format": "",
+          "error_messages": {
+            "format": ""
+          },
+          "reference_to": [
+            "sys_assets"
+          ]
+        }
+      ]
+    }
+  ]
+}

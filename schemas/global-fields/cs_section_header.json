@@ -1,0 +1,98 @@
+{
+  "title": "Section header",
+  "uid": "cs_section_header",
+  "description": "The heading block that introduces a section: optional eyebrow, heading and subheading.",
+  "schema": [
+    {
+      "data_type": "text",
+      "uid": "eyebrow",
+      "display_name": "Eyebrow",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Optional short label above the heading, e.g. \"New\" or \"Case study\".",
+        "default_value": "",
+        "version": 3
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "max": 40
+    },
+    {
+      "data_type": "text",
+      "uid": "heading",
+      "display_name": "Heading",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "The main heading for this section.",
+        "default_value": "",
+        "version": 3
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "max": 100
+    },
+    {
+      "data_type": "text",
+      "uid": "subheading",
+      "display_name": "Subheading",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Optional supporting sentence under the heading.",
+        "default_value": "",
+        "multiline": true,
+        "version": 3
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "max": 250
+    },
+    {
+      "data_type": "text",
+      "display_type": "dropdown",
+      "uid": "heading_level",
+      "display_name": "Heading level",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Use H2 for a main section. Use H3 only when this section sits inside another H2 section. The page title is always H1.",
+        "default_value": "h2",
+        "default_key": "H2 - main section",
+        "version": 3
+      },
+      "enum": {
+        "advanced": true,
+        "choices": [
+          {
+            "key": "H2 - main section",
+            "value": "h2"
+          },
+          {
+            "key": "H3 - subsection",
+            "value": "h3"
+          }
+        ]
+      }
+    }
+  ]
+}

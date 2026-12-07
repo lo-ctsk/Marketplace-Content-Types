@@ -1,0 +1,55 @@
+{
+  "title": "Button",
+  "uid": "cs_button",
+  "description": "A call-to-action button: a link plus how much emphasis it gets.",
+  "schema": [
+    {
+      "data_type": "global_field",
+      "uid": "link",
+      "display_name": "Link",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Where the button goes and what it says."
+      },
+      "reference_to": "cs_link"
+    },
+    {
+      "data_type": "text",
+      "display_type": "dropdown",
+      "uid": "emphasis",
+      "display_name": "Emphasis",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "How much attention this button should get. Use one Primary button per section at most.",
+        "default_value": "primary",
+        "default_key": "Primary",
+        "version": 3
+      },
+      "enum": {
+        "advanced": true,
+        "choices": [
+          {
+            "key": "Primary",
+            "value": "primary"
+          },
+          {
+            "key": "Secondary",
+            "value": "secondary"
+          },
+          {
+            "key": "Tertiary",
+            "value": "tertiary"
+          }
+        ]
+      }
+    }
+  ]
+}

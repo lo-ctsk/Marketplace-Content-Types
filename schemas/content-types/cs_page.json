@@ -1,0 +1,151 @@
+{
+  "title": "Page",
+  "uid": "cs_page",
+  "description": "Any page on the site, built from sections. Use it for the home page, landing pages, About, Contact and listing pages.",
+  "options": {
+    "title": "title",
+    "sub_title": [],
+    "is_page": true,
+    "singleton": false,
+    "url_pattern": "/:title",
+    "url_prefix": "/"
+  },
+  "schema": [
+    {
+      "data_type": "text",
+      "uid": "title",
+      "display_name": "Title",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Internal name of the page. Also used as the search title if SEO is left empty.",
+        "_default": true,
+        "version": 3
+      },
+      "max": 100
+    },
+    {
+      "data_type": "text",
+      "uid": "url",
+      "display_name": "URL",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": true,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Address of this page, starting with /. The home page is /.",
+        "_default": true,
+        "version": 3
+      },
+      "format": "^/[a-z0-9/-]*$",
+      "error_messages": {
+        "format": "Start with / and use only lowercase letters, numbers, hyphens and slashes, e.g. /about-us"
+      }
+    },
+    {
+      "data_type": "blocks",
+      "uid": "sections",
+      "display_name": "Sections",
+      "mandatory": false,
+      "multiple": true,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Build the page from top to bottom. Start with a Hero on most pages."
+      },
+      "blocks": [
+        {
+          "title": "Hero",
+          "uid": "hero",
+          "reference_to": "cs_hero"
+        },
+        {
+          "title": "Rich text",
+          "uid": "rich_text",
+          "reference_to": "cs_rich_text"
+        },
+        {
+          "title": "Card grid",
+          "uid": "card_grid",
+          "reference_to": "cs_card_grid"
+        },
+        {
+          "title": "Content feed",
+          "uid": "content_feed",
+          "reference_to": "cs_content_feed"
+        },
+        {
+          "title": "Call to action",
+          "uid": "cta",
+          "reference_to": "cs_cta"
+        },
+        {
+          "title": "Accordion",
+          "uid": "accordion",
+          "reference_to": "cs_accordion"
+        },
+        {
+          "title": "Callout",
+          "uid": "callout",
+          "reference_to": "cs_callout"
+        },
+        {
+          "title": "Media gallery",
+          "uid": "media_gallery",
+          "reference_to": "cs_media_gallery"
+        },
+        {
+          "title": "Shared section",
+          "uid": "shared_section_ref",
+          "reference_to": "cs_shared_section_ref"
+        }
+      ]
+    },
+    {
+      "data_type": "taxonomy",
+      "uid": "taxonomies",
+      "display_name": "Topics",
+      "mandatory": false,
+      "multiple": true,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Pick up to 5 topics. Content feeds set to \"latest\" use these to choose related articles.",
+        "default_value": ""
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "cs_topics",
+          "max_terms": 5,
+          "mandatory": false,
+          "multiple": true,
+          "non_localizable": false
+        }
+      ],
+      "format": "",
+      "error_messages": {
+        "format": ""
+      }
+    },
+    {
+      "data_type": "global_field",
+      "uid": "seo",
+      "display_name": "SEO",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Search and social sharing settings. Leave empty to use the page title."
+      },
+      "reference_to": "cs_seo"
+    }
+  ]
+}

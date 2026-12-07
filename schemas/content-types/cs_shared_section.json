@@ -1,0 +1,59 @@
+{
+  "title": "Shared section",
+  "uid": "cs_shared_section",
+  "description": "A section written once and placed on many pages, such as a standard call to action. Editing it updates every page that uses it.",
+  "options": {
+    "title": "title",
+    "sub_title": [],
+    "is_page": false,
+    "singleton": false
+  },
+  "schema": [
+    {
+      "data_type": "text",
+      "uid": "title",
+      "display_name": "Title",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Internal name so editors can find it, e.g. \"Newsletter signup CTA\".",
+        "_default": true,
+        "version": 3
+      },
+      "max": 100
+    },
+    {
+      "data_type": "blocks",
+      "uid": "content",
+      "display_name": "Content",
+      "mandatory": true,
+      "multiple": true,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "The block or blocks that make up this shared section."
+      },
+      "blocks": [
+        {
+          "title": "Hero",
+          "uid": "hero",
+          "reference_to": "cs_hero"
+        },
+        {
+          "title": "Call to action",
+          "uid": "cta",
+          "reference_to": "cs_cta"
+        },
+        {
+          "title": "Callout",
+          "uid": "callout",
+          "reference_to": "cs_callout"
+        }
+      ]
+    }
+  ]
+}

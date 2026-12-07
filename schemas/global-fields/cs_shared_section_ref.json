@@ -1,0 +1,25 @@
+{
+  "title": "Shared section reference",
+  "uid": "cs_shared_section_ref",
+  "description": "Places a shared section on the page. The shared section is written once and reused on many pages.",
+  "schema": [
+    {
+      "data_type": "reference",
+      "uid": "section",
+      "display_name": "Shared section",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Pick a shared section. Edits to it update every page that uses it.",
+        "ref_multiple": false,
+        "ref_multiple_content_types": true
+      },
+      "reference_to": [
+        "cs_shared_section"
+      ]
+    }
+  ]
+}

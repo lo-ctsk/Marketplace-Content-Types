@@ -1,0 +1,181 @@
+{
+  "title": "Navigation",
+  "uid": "cs_navigation",
+  "description": "A menu, from a simple list of links to a mega menu. Create one entry per menu, e.g. Header and Footer.",
+  "options": {
+    "title": "title",
+    "sub_title": [],
+    "is_page": false,
+    "singleton": false
+  },
+  "schema": [
+    {
+      "data_type": "text",
+      "uid": "title",
+      "display_name": "Title",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Internal name for this menu, e.g. \"Header\" or \"Footer\".",
+        "_default": true,
+        "version": 3
+      },
+      "max": 60
+    },
+    {
+      "data_type": "blocks",
+      "uid": "items",
+      "display_name": "Menu items",
+      "mandatory": false,
+      "multiple": true,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Add items in the order they should appear. Use Link for a single link, Link group for a labeled list, and Mega panel for a large dropdown."
+      },
+      "blocks": [
+        {
+          "title": "Link",
+          "uid": "link",
+          "reference_to": "cs_link"
+        },
+        {
+          "title": "Link group",
+          "uid": "link_group",
+          "schema": [
+            {
+              "data_type": "text",
+              "uid": "label",
+              "display_name": "Group label",
+              "mandatory": true,
+              "multiple": false,
+              "non_localizable": false,
+              "unique": false,
+              "field_metadata": {
+                "description": "",
+                "instruction": "Heading for this group of links, e.g. \"Resources\".",
+                "default_value": "",
+                "version": 3
+              },
+              "format": "",
+              "error_messages": {
+                "format": ""
+              },
+              "max": 60
+            },
+            {
+              "data_type": "global_field",
+              "uid": "links",
+              "display_name": "Links",
+              "mandatory": true,
+              "multiple": true,
+              "max_instance": 12,
+              "non_localizable": false,
+              "unique": false,
+              "field_metadata": {
+                "description": "",
+                "instruction": "Add the links in this group, up to 12."
+              },
+              "reference_to": "cs_link"
+            }
+          ]
+        },
+        {
+          "title": "Mega panel",
+          "uid": "mega_panel",
+          "schema": [
+            {
+              "data_type": "text",
+              "uid": "label",
+              "display_name": "Panel label",
+              "mandatory": true,
+              "multiple": false,
+              "non_localizable": false,
+              "unique": false,
+              "field_metadata": {
+                "description": "",
+                "instruction": "Text of the menu item that opens this panel, e.g. \"Products\".",
+                "default_value": "",
+                "version": 3
+              },
+              "format": "",
+              "error_messages": {
+                "format": ""
+              },
+              "max": 60
+            },
+            {
+              "data_type": "group",
+              "uid": "columns",
+              "display_name": "Columns",
+              "mandatory": true,
+              "multiple": true,
+              "max_instance": 4,
+              "non_localizable": false,
+              "unique": false,
+              "field_metadata": {
+                "description": "",
+                "instruction": "Add up to 4 columns. Each column is a heading with a list of links."
+              },
+              "schema": [
+                {
+                  "data_type": "text",
+                  "uid": "heading",
+                  "display_name": "Column heading",
+                  "mandatory": true,
+                  "multiple": false,
+                  "non_localizable": false,
+                  "unique": false,
+                  "field_metadata": {
+                    "description": "",
+                    "instruction": "Short heading for this column.",
+                    "default_value": "",
+                    "version": 3
+                  },
+                  "format": "",
+                  "error_messages": {
+                    "format": ""
+                  },
+                  "max": 60
+                },
+                {
+                  "data_type": "global_field",
+                  "uid": "links",
+                  "display_name": "Links",
+                  "mandatory": true,
+                  "multiple": true,
+                  "max_instance": 10,
+                  "non_localizable": false,
+                  "unique": false,
+                  "field_metadata": {
+                    "description": "",
+                    "instruction": "Add the links in this column, up to 10."
+                  },
+                  "reference_to": "cs_link"
+                }
+              ]
+            },
+            {
+              "data_type": "global_field",
+              "uid": "featured",
+              "display_name": "Featured card",
+              "mandatory": false,
+              "multiple": false,
+              "non_localizable": false,
+              "unique": false,
+              "field_metadata": {
+                "description": "",
+                "instruction": "Optional card shown beside the columns to promote one item."
+              },
+              "reference_to": "cs_card"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

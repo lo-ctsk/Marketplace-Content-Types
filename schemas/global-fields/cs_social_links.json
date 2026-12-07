@@ -1,0 +1,109 @@
+{
+  "title": "Social links",
+  "uid": "cs_social_links",
+  "description": "A list of social media profiles.",
+  "schema": [
+    {
+      "data_type": "group",
+      "uid": "links",
+      "display_name": "Links",
+      "mandatory": false,
+      "multiple": true,
+      "max_instance": 12,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Add one row per social profile, in the order they should appear."
+      },
+      "schema": [
+        {
+          "data_type": "text",
+          "display_type": "dropdown",
+          "uid": "platform",
+          "display_name": "Platform",
+          "mandatory": true,
+          "multiple": false,
+          "non_localizable": false,
+          "unique": false,
+          "field_metadata": {
+            "description": "",
+            "instruction": "Which network this profile is on.",
+            "default_value": "linkedin",
+            "default_key": "LinkedIn",
+            "version": 3
+          },
+          "enum": {
+            "advanced": true,
+            "choices": [
+              {
+                "key": "LinkedIn",
+                "value": "linkedin"
+              },
+              {
+                "key": "X (Twitter)",
+                "value": "x"
+              },
+              {
+                "key": "Bluesky",
+                "value": "bluesky"
+              },
+              {
+                "key": "Mastodon",
+                "value": "mastodon"
+              },
+              {
+                "key": "Threads",
+                "value": "threads"
+              },
+              {
+                "key": "Facebook",
+                "value": "facebook"
+              },
+              {
+                "key": "Instagram",
+                "value": "instagram"
+              },
+              {
+                "key": "YouTube",
+                "value": "youtube"
+              },
+              {
+                "key": "TikTok",
+                "value": "tiktok"
+              },
+              {
+                "key": "GitHub",
+                "value": "github"
+              },
+              {
+                "key": "Other",
+                "value": "other"
+              }
+            ]
+          }
+        },
+        {
+          "data_type": "text",
+          "uid": "url",
+          "display_name": "Profile URL",
+          "mandatory": true,
+          "multiple": false,
+          "non_localizable": false,
+          "unique": false,
+          "field_metadata": {
+            "description": "",
+            "instruction": "Full address of the profile, e.g. https://www.linkedin.com/company/example.",
+            "default_value": "",
+            "placeholder": "https://",
+            "version": 3
+          },
+          "format": "^https?://.+",
+          "error_messages": {
+            "format": "Enter a full address starting with https://"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "title": "Author",
+  "uid": "cs_author",
+  "description": "A person who writes articles.",
+  "options": {
+    "title": "title",
+    "sub_title": [],
+    "is_page": false,
+    "singleton": false
+  },
+  "schema": [
+    {
+      "data_type": "text",
+      "uid": "title",
+      "display_name": "Name",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "The author's full name.",
+        "_default": true,
+        "version": 3
+      },
+      "max": 100
+    },
+    {
+      "data_type": "text",
+      "uid": "role",
+      "display_name": "Role",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Job title or short description, e.g. \"Senior Developer Advocate\".",
+        "default_value": "",
+        "version": 3
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "max": 100
+    },
+    {
+      "data_type": "text",
+      "uid": "bio",
+      "display_name": "Bio",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Two or three sentences about the author, written in the third person.",
+        "default_value": "",
+        "multiline": true,
+        "version": 3
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "max": 500
+    },
+    {
+      "data_type": "global_field",
+      "uid": "headshot",
+      "display_name": "Headshot",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Optional photo of the author. A square image works best."
+      },
+      "reference_to": "cs_media"
+    },
+    {
+      "data_type": "global_field",
+      "uid": "social_links",
+      "display_name": "Social links",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Optional profiles where readers can follow the author."
+      },
+      "reference_to": "cs_social_links"
+    }
+  ]
+}

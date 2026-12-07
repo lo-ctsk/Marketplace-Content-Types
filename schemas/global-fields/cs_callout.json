@@ -1,0 +1,71 @@
+{
+  "title": "Callout",
+  "uid": "cs_callout",
+  "description": "A highlighted note, such as a tip or warning.",
+  "schema": [
+    {
+      "data_type": "text",
+      "display_type": "dropdown",
+      "uid": "tone",
+      "display_name": "Tone",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "What kind of note this is. The site styles each tone differently.",
+        "default_value": "info",
+        "default_key": "Info",
+        "version": 3
+      },
+      "enum": {
+        "advanced": true,
+        "choices": [
+          {
+            "key": "Info",
+            "value": "info"
+          },
+          {
+            "key": "Tip",
+            "value": "tip"
+          },
+          {
+            "key": "Success",
+            "value": "success"
+          },
+          {
+            "key": "Warning",
+            "value": "warning"
+          }
+        ]
+      }
+    },
+    {
+      "data_type": "json",
+      "uid": "body",
+      "display_name": "Body",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "The note itself. Keep it to a few sentences.",
+        "allow_json_rte": true,
+        "embed_entry": false,
+        "default_value": "",
+        "multiline": false,
+        "rich_text_type": "basic",
+        "options": []
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "reference_to": [
+        "sys_assets"
+      ]
+    }
+  ]
+}

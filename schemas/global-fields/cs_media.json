@@ -1,0 +1,71 @@
+{
+  "title": "Media",
+  "uid": "cs_media",
+  "description": "An image with the alt text and caption that should always travel with it.",
+  "schema": [
+    {
+      "data_type": "file",
+      "uid": "asset",
+      "display_name": "Image",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Upload or choose an image. Accepted: JPG, PNG, GIF, WebP, AVIF, SVG.",
+        "rich_text_type": "standard"
+      },
+      "extensions": [
+        "jpg",
+        "jpeg",
+        "png",
+        "gif",
+        "webp",
+        "avif",
+        "svg"
+      ]
+    },
+    {
+      "data_type": "text",
+      "uid": "alt_text",
+      "display_name": "Alt text",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Describe what the image shows for people who can't see it, in one sentence. Don't start with \"Image of\".",
+        "default_value": "",
+        "version": 3
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "max": 250
+    },
+    {
+      "data_type": "text",
+      "uid": "caption",
+      "display_name": "Caption",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Optional. Shown under the image. Include the credit here if needed, e.g. \"Photo: Jane Doe\".",
+        "default_value": "",
+        "multiline": true,
+        "version": 3
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "max": 300
+    }
+  ]
+}

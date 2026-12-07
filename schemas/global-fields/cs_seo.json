@@ -1,0 +1,157 @@
+{
+  "title": "SEO",
+  "uid": "cs_seo",
+  "description": "Search and social sharing metadata for a page or article.",
+  "schema": [
+    {
+      "data_type": "text",
+      "uid": "meta_title",
+      "display_name": "Meta title",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Title shown in search results and the browser tab. Up to 60 characters. Leave empty to use the entry title.",
+        "default_value": "",
+        "version": 3
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "max": 60
+    },
+    {
+      "data_type": "text",
+      "uid": "meta_description",
+      "display_name": "Meta description",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Summary shown under the title in search results. Up to 160 characters.",
+        "default_value": "",
+        "multiline": true,
+        "version": 3
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "max": 160
+    },
+    {
+      "data_type": "text",
+      "uid": "canonical_url",
+      "display_name": "Canonical URL",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Leave empty in most cases. Only fill this if the same content lives at another address that should rank instead.",
+        "default_value": "",
+        "placeholder": "https://",
+        "version": 3
+      },
+      "format": "^https?://.+",
+      "error_messages": {
+        "format": "Enter a full address starting with https://"
+      }
+    },
+    {
+      "data_type": "boolean",
+      "uid": "noindex",
+      "display_name": "Hide from search engines",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Turn on to keep this entry out of search results, e.g. for thank-you pages or duplicates.",
+        "default_value": false
+      }
+    },
+    {
+      "data_type": "group",
+      "uid": "advanced",
+      "display_name": "Advanced",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Optional social sharing image and structured data type. Social posts use the meta title and description above."
+      },
+      "schema": [
+        {
+          "data_type": "global_field",
+          "uid": "og_image",
+          "display_name": "Social image",
+          "mandatory": false,
+          "multiple": false,
+          "non_localizable": false,
+          "unique": false,
+          "field_metadata": {
+            "description": "",
+            "instruction": "Image used when the link is shared on social media. 1200 x 630 pixels works best."
+          },
+          "reference_to": "cs_media"
+        },
+        {
+          "data_type": "text",
+          "display_type": "dropdown",
+          "uid": "structured_data_type",
+          "display_name": "Structured data type",
+          "mandatory": true,
+          "multiple": false,
+          "non_localizable": false,
+          "unique": false,
+          "field_metadata": {
+            "description": "",
+            "instruction": "Tells search engines what kind of content this is. Pick the closest match.",
+            "default_value": "WebPage",
+            "default_key": "Web page",
+            "version": 3
+          },
+          "enum": {
+            "advanced": true,
+            "choices": [
+              {
+                "key": "Web page",
+                "value": "WebPage"
+              },
+              {
+                "key": "Article",
+                "value": "Article"
+              },
+              {
+                "key": "FAQ page",
+                "value": "FAQPage"
+              },
+              {
+                "key": "About page",
+                "value": "AboutPage"
+              },
+              {
+                "key": "Contact page",
+                "value": "ContactPage"
+              },
+              {
+                "key": "Collection page (list of items)",
+                "value": "CollectionPage"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "title": "Code",
+  "uid": "cs_code",
+  "description": "One or more code samples, shown as tabs. Optional block: not on Page by default, to stay under the 100-field limit.",
+  "schema": [
+    {
+      "data_type": "group",
+      "uid": "tabs",
+      "display_name": "Tabs",
+      "mandatory": true,
+      "multiple": true,
+      "max_instance": 8,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Add one tab per code sample, e.g. one per language. A single tab shows without tab labels."
+      },
+      "schema": [
+        {
+          "data_type": "text",
+          "uid": "label",
+          "display_name": "Tab label",
+          "mandatory": false,
+          "multiple": false,
+          "non_localizable": false,
+          "unique": false,
+          "field_metadata": {
+            "description": "",
+            "instruction": "Short tab name, e.g. \"npm\" or \"TypeScript\". Needed when there is more than one tab.",
+            "default_value": "",
+            "version": 3
+          },
+          "format": "",
+          "error_messages": {
+            "format": ""
+          },
+          "max": 40
+        },
+        {
+          "data_type": "text",
+          "display_type": "dropdown",
+          "uid": "language",
+          "display_name": "Language",
+          "mandatory": true,
+          "multiple": false,
+          "non_localizable": false,
+          "unique": false,
+          "field_metadata": {
+            "description": "",
+            "instruction": "Used for syntax highlighting.",
+            "default_value": "plaintext",
+            "default_key": "Plain text",
+            "version": 3
+          },
+          "enum": {
+            "advanced": true,
+            "choices": [
+              {
+                "key": "Plain text",
+                "value": "plaintext"
+              },
+              {
+                "key": "Bash / shell",
+                "value": "bash"
+              },
+              {
+                "key": "JavaScript",
+                "value": "javascript"
+              },
+              {
+                "key": "TypeScript",
+                "value": "typescript"
+              },
+              {
+                "key": "JSX",
+                "value": "jsx"
+              },
+              {
+                "key": "TSX",
+                "value": "tsx"
+              },
+              {
+                "key": "JSON",
+                "value": "json"
+              },
+              {
+                "key": "HTML",
+                "value": "html"
+              },
+              {
+                "key": "CSS",
+                "value": "css"
+              },
+              {
+                "key": "GraphQL",
+                "value": "graphql"
+              },
+              {
+                "key": "Python",
+                "value": "python"
+              },
+              {
+                "key": "Go",
+                "value": "go"
+              },
+              {
+                "key": "Java",
+                "value": "java"
+              },
+              {
+                "key": "C#",
+                "value": "csharp"
+              },
+              {
+                "key": "PHP",
+                "value": "php"
+              },
+              {
+                "key": "Ruby",
+                "value": "ruby"
+              },
+              {
+                "key": "YAML",
+                "value": "yaml"
+              },
+              {
+                "key": "SQL",
+                "value": "sql"
+              }
+            ]
+          }
+        },
+        {
+          "data_type": "text",
+          "uid": "filename",
+          "display_name": "File name",
+          "mandatory": false,
+          "multiple": false,
+          "non_localizable": false,
+          "unique": false,
+          "field_metadata": {
+            "description": "",
+            "instruction": "Optional. Shown above the code, e.g. lib/contentstack.ts.",
+            "default_value": "",
+            "version": 3
+          },
+          "format": "",
+          "error_messages": {
+            "format": ""
+          },
+          "max": 120
+        },
+        {
+          "data_type": "text",
+          "uid": "code",
+          "display_name": "Code",
+          "mandatory": true,
+          "multiple": false,
+          "non_localizable": false,
+          "unique": false,
+          "field_metadata": {
+            "description": "",
+            "instruction": "Paste the code. Spacing and indentation are kept exactly as entered.",
+            "default_value": "",
+            "multiline": true,
+            "version": 3
+          },
+          "format": "",
+          "error_messages": {
+            "format": ""
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "title": "Site settings",
+  "uid": "cs_site_settings",
+  "description": "Site-wide settings: name, logo, default SEO, header and footer menus. There is only one entry.",
+  "options": {
+    "title": "title",
+    "sub_title": [],
+    "is_page": false,
+    "singleton": true
+  },
+  "schema": [
+    {
+      "data_type": "text",
+      "uid": "title",
+      "display_name": "Site name",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "The site's name, as used in browser tabs and search results.",
+        "_default": true,
+        "version": 3
+      },
+      "max": 80
+    },
+    {
+      "data_type": "global_field",
+      "uid": "logo",
+      "display_name": "Logo",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "The site logo. SVG is best."
+      },
+      "reference_to": "cs_media"
+    },
+    {
+      "data_type": "global_field",
+      "uid": "default_seo",
+      "display_name": "Default SEO",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Used by any page or article that leaves its own SEO fields empty."
+      },
+      "reference_to": "cs_seo"
+    },
+    {
+      "data_type": "reference",
+      "uid": "header_navigation",
+      "display_name": "Header menu",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "The Navigation entry shown at the top of every page.",
+        "ref_multiple": false,
+        "ref_multiple_content_types": true
+      },
+      "reference_to": [
+        "cs_navigation"
+      ]
+    },
+    {
+      "data_type": "reference",
+      "uid": "footer_navigation",
+      "display_name": "Footer menu",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "The Navigation entry shown at the bottom of every page.",
+        "ref_multiple": false,
+        "ref_multiple_content_types": true
+      },
+      "reference_to": [
+        "cs_navigation"
+      ]
+    },
+    {
+      "data_type": "text",
+      "uid": "footer_legal_text",
+      "display_name": "Footer legal text",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Copyright and legal line shown in the footer, e.g. \"© 2026 Example Inc. All rights reserved.\"",
+        "default_value": "",
+        "multiline": true,
+        "version": 3
+      },
+      "format": "",
+      "error_messages": {
+        "format": ""
+      },
+      "max": 500
+    },
+    {
+      "data_type": "global_field",
+      "uid": "social_links",
+      "display_name": "Social links",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "The organization's social profiles, shown in the footer."
+      },
+      "reference_to": "cs_social_links"
+    },
+    {
+      "data_type": "group",
+      "uid": "announcement_bar",
+      "display_name": "Announcement bar",
+      "mandatory": false,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "A short message shown above the header on every page."
+      },
+      "schema": [
+        {
+          "data_type": "boolean",
+          "uid": "enabled",
+          "display_name": "Show announcement",
+          "mandatory": false,
+          "multiple": false,
+          "non_localizable": false,
+          "unique": false,
+          "field_metadata": {
+            "description": "",
+            "instruction": "Turn on to show the announcement bar.",
+            "default_value": false
+          }
+        },
+        {
+          "data_type": "text",
+          "uid": "message",
+          "display_name": "Message",
+          "mandatory": false,
+          "multiple": false,
+          "non_localizable": false,
+          "unique": false,
+          "field_metadata": {
+            "description": "",
+            "instruction": "Keep it short, e.g. \"Our 2026 report is out.\" Up to 140 characters.",
+            "default_value": "",
+            "version": 3
+          },
+          "format": "",
+          "error_messages": {
+            "format": ""
+          },
+          "max": 140
+        },
+        {
+          "data_type": "global_field",
+          "uid": "link",
+          "display_name": "Link",
+          "mandatory": false,
+          "multiple": false,
+          "non_localizable": false,
+          "unique": false,
+          "field_metadata": {
+            "description": "",
+            "instruction": "Optional link after the message."
+          },
+          "reference_to": "cs_link"
+        }
+      ]
+    }
+  ]
+}

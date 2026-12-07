@@ -1,0 +1,29 @@
+{
+  "taxonomy": {
+    "uid": "cs_topics",
+    "name": "Topics",
+    "description": "Subject areas used to group articles and pages and to fill \"latest\" content feeds."
+  },
+  "terms": [
+    {
+      "uid": "guides",
+      "name": "Guides"
+    },
+    {
+      "uid": "product",
+      "name": "Product"
+    },
+    {
+      "uid": "engineering",
+      "name": "Engineering"
+    },
+    {
+      "uid": "customer_stories",
+      "name": "Customer stories"
+    },
+    {
+      "uid": "news",
+      "name": "News"
+    }
+  ]
+}

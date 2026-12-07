@@ -15,7 +15,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "schemas:validate": "node scripts/validate.mjs",
+    "schemas:plan": "node scripts/build.mjs --dry-run",
+    "schemas:build": "node scripts/build.mjs"
   },
   "dependencies": {
     "@contentstack/delivery-sdk": "^5.6.2",

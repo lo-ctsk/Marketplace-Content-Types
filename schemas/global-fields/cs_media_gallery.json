@@ -1,0 +1,52 @@
+{
+  "title": "Media gallery",
+  "uid": "cs_media_gallery",
+  "description": "A set of images shown as a grid or carousel.",
+  "schema": [
+    {
+      "data_type": "global_field",
+      "uid": "items",
+      "display_name": "Images",
+      "mandatory": true,
+      "multiple": true,
+      "max_instance": 24,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Add the images in the order they should appear. Up to 24."
+      },
+      "reference_to": "cs_media"
+    },
+    {
+      "data_type": "text",
+      "display_type": "dropdown",
+      "uid": "layout",
+      "display_name": "Layout",
+      "mandatory": true,
+      "multiple": false,
+      "non_localizable": false,
+      "unique": false,
+      "field_metadata": {
+        "description": "",
+        "instruction": "Grid shows all images at once. Carousel shows one at a time.",
+        "default_value": "grid",
+        "default_key": "Grid",
+        "version": 3
+      },
+      "enum": {
+        "advanced": true,
+        "choices": [
+          {
+            "key": "Grid",
+            "value": "grid"
+          },
+          {
+            "key": "Carousel",
+            "value": "carousel"
+          }
+        ]
+      }
+    }
+  ]
+}
